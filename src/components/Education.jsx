@@ -46,8 +46,8 @@ export default function Education() {
           {/* Education Column */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
-            viewport={{ once: false, margin: "-50px" }} whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: false, margin: "-100px" }}
+            viewport={{ once: true, margin: "-50px" }} whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6 }}
           >
             <div className="mb-10">
@@ -80,8 +80,8 @@ export default function Education() {
           {/* Achievements Column */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
-            viewport={{ once: false, margin: "-50px" }} whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: false, margin: "-100px" }}
+            viewport={{ once: true, margin: "-50px" }} whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <div className="mb-10">

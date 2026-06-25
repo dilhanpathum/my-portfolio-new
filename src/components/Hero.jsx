@@ -130,7 +130,7 @@ export default function Hero() {
           </motion.div>
 
           <motion.div
-            viewport={{ once: false, margin: "-50px" }} whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true, margin: "-50px" }} whileInView={{ opacity: 1, scale: 1 }}
             initial={{ opacity: 0, scale: 0.8 }}
             transition={{ duration: 1, delay: 0.2 }}
             className="hidden lg:flex justify-center items-center relative"

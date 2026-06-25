@@ -33,8 +33,8 @@ export default function Experience() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
-          viewport={{ once: false, margin: "-50px" }} whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, margin: "-100px" }}
+          viewport={{ once: true, margin: "-50px" }} whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
@@ -53,8 +53,8 @@ export default function Experience() {
               <motion.div
                 key={index}
                 initial={{ opacity: 0, x: -30 }}
-                viewport={{ once: false, margin: "-50px" }} whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: false, margin: "-100px" }}
+                viewport={{ once: true, margin: "-50px" }} whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5, delay: index * 0.2 }}
                 className="relative pl-8 md:pl-24"
               >

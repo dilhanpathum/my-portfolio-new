@@ -74,7 +74,7 @@ export default function Projects() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
-          viewport={{ once: false, margin: "-50px" }} whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }} whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
@@ -89,7 +89,7 @@ export default function Projects() {
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}
-              viewport={{ once: false, margin: "-50px" }} whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }} whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               className="glass rounded-2xl flex flex-col h-full group hover:-translate-y-2 hover:border-cyan-500/50 hover:shadow-[0_10px_30px_rgba(6,182,212,0.15)] transition-all duration-300 overflow-hidden"
             >
